@@ -1,0 +1,28 @@
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# VPN configuration files
+*.ovpn
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+
+# Editor files
+*.sublime-workspace
+*.sublime-project
+.vscode/
+
+# Private files
+private/
+secrets/

@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100">
+
+    <rect width="100"
+          height="100"
+          rx="19"
+          fill="#090810"/>
+
+    <rect x="2"
+          y="2"
+          width="96"
+          height="96"
+          rx="17"
+          fill="none"
+          stroke="#a43bb9"
+          stroke-width="2"/>
+
+    <text x="50"
+          y="46"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-weight="bold"
+          font-size="34"
+          fill="#f5f2fa">SB</text>
+
+    <text x="50"
+          y="76"
+          text-anchor="middle"
+          font-family="monospace"
+          font-weight="bold"
+          font-size="29"
+          fill="#e95bdf">&lt;/&gt;</text>
+
+</svg>
