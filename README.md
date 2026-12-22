@@ -192,25 +192,7 @@ https://suranjana-banerjee.github.io/cybersecurity-portfolio/
 
 ---
 
-## `09 / CONNECT`
-
-### Establish a Connection
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suranjana-Banerjee)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://profile.hackthebox.com/profile/01a2279c-81d6-732c-97c7-be2d334dfb9c)
-[![Portfolio](https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suranjana-banerjee.github.io/cybersecurity-portfolio/)
-
-</div>
-
-For professional opportunities, collaborations
-and cybersecurity discussions, please visit
-the contact section of my portfolio.
-
----
-
-## `10 / ETHICS`
+## `09 / ETHICS`
 
 All cybersecurity projects and security testing
 activities showcased in this portfolio are intended
